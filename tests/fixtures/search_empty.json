@@ -1,0 +1,8 @@
+{
+ "query": "xyzqwv",
+ "limit": 5,
+ "offset": 0,
+ "estimatedTotalHits": 0,
+ "hits": [],
+ "processingTimeMs": 0
+}

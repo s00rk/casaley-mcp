@@ -1,0 +1,38 @@
+{
+ "result": "true",
+ "in_wishlist": false,
+ "product": [
+  {
+   "Articulo": "03881759",
+   "upc": "7501020500080",
+   "artconpie": "4 LT",
+   "unitmeasure": "PZ",
+   "artdesc": "Leche premium lala  3.78 lt",
+   "mixmatchcode": "",
+   "picture_name2": "\\Images\\07501020500080\\07501020500080.2.jpg",
+   "normal_price": "106.9",
+   "special_price": 88.0,
+   "priv_price": null,
+   "Brand": "Lala",
+   "Description": "",
+   "grupodesc": "Comida y Algo Mas",
+   "catdesc": "LACTEOS REFRIGERADOS",
+   "subcatdesc": null,
+   "UNITCONVERT": null,
+   "UNITMEASURE2": null,
+   "GRAMS": null,
+   "productInfo": null,
+   "productSpec": null,
+   "productPictures": "",
+   "apartado": null,
+   "msi": null,
+   "productType": 1,
+   "combo": null,
+   "productscombo": null,
+   "promocombo": null,
+   "DescriptionCombo": null,
+   "Emarsyscategory": "ABA>Comida y Algo Mas>LACTEOS REFRIGERADOS>"
+  }
+ ],
+ "images": null
+}

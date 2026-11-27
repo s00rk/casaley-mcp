@@ -1,0 +1,73 @@
+{
+ "result": "true",
+ "banner": {
+  "id": 7813,
+  "order": null,
+  "image": "/system/banners/images/000/007/813/original/2026-11-23_16_49_19_-0700.png?1795477759",
+  "fam": "",
+  "subfam": "",
+  "group": "",
+  "cat": "",
+  "subcat": "",
+  "departmentid": "",
+  "web": true,
+  "promotion_id": null,
+  "promotion_name": null,
+  "creative_name": null,
+  "creative_slot": null,
+  "assigned_products": [
+   {
+    "upc": "7503061640336",
+    "status": "A"
+   }
+  ],
+  "banner_products": [
+   {
+    "Articulo": "12330878",
+    "upc": "7503061640336",
+    "artconpie": "8GR",
+    "unitmeasure": "PZ",
+    "artdesc": "Concentrado polvo naranja zuko 8 gr",
+    "mixmatchcode": null,
+    "picture_name": "\\Images\\07503061640336\\07503061640336.1.jpg",
+    "normal_price": "7.9",
+    "special_price": null,
+    "priv_price": null,
+    "Brand": "Zuko",
+    "PICTURE_NAME2": "\\Images\\07503061640336\\07503061640336.2.jpg",
+    "UNITCONVERT": null,
+    "UNITMEASURE2": null,
+    "GRAMS": null,
+    "msi": null,
+    "productType": 1,
+    "combo": "0",
+    "productscombo": "<root><Producto upc=\"7503061640336\" cantidad=\"3\"/></root>",
+    "promocombo": "21.0",
+    "DescriptionCombo": "3 X 21.00"
+   },
+   {
+    "Articulo": "12330881",
+    "upc": "7503061640367",
+    "artconpie": "8GR",
+    "unitmeasure": "PZ",
+    "artdesc": "Concentrado polvo piña zuko 8 gr",
+    "mixmatchcode": null,
+    "picture_name": "\\Images\\07503061640367\\07503061640367.1.jpg",
+    "normal_price": "7.9",
+    "special_price": null,
+    "priv_price": null,
+    "Brand": "Zuko",
+    "PICTURE_NAME2": "\\Images\\07503061640367\\07503061640367.2.jpg",
+    "UNITCONVERT": null,
+    "UNITMEASURE2": null,
+    "GRAMS": null,
+    "msi": null,
+    "productType": 1,
+    "combo": "0",
+    "productscombo": "<root><Producto upc=\"7503061640367\" cantidad=\"3\"/></root>",
+    "promocombo": "21.0",
+    "DescriptionCombo": "3 X 21.00"
+   }
+  ]
+ }
+}

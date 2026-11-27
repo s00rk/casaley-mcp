@@ -1,0 +1,127 @@
+{
+ "result": "true",
+ "products": {
+  "401": [
+   {
+    "orderby": 101,
+    "DEPARTAMENTO": "401",
+    "DEPNOM": "¡BRILLOS DE NAVIDAD!",
+    "Articulo": "05797657",
+    "upc": "7501630236225",
+    "artconpie": "170 GR",
+    "unitmeasure": "PZ",
+    "artdesc": "Casa navideña galleta de jengibre chica grand brand 170 gr",
+    "mixmatchcode": null,
+    "picture_name": "\\Images\\07501630236225\\07501630236225.1.jpg",
+    "normal_price": "59.9",
+    "special_price": null,
+    "priv_price": null,
+    "Brand": "Grand Brand",
+    "picture_name2": "\\Images\\07501630236225\\07501630236225.2.jpg",
+    "UNITCONVERT": null,
+    "UNITMEASURE2": null,
+    "GRAMS": null,
+    "msi": null,
+    "productType": 1,
+    "combo": null,
+    "productscombo": null,
+    "promocombo": null,
+    "DescriptionCombo": null
+   },
+   {
+    "orderby": 102,
+    "DEPARTAMENTO": "401",
+    "DEPNOM": "¡BRILLOS DE NAVIDAD!",
+    "Articulo": "12327821",
+    "upc": "7500478047673",
+    "artconpie": "280 GR",
+    "unitmeasure": "PZ",
+    "artdesc": "Galleta surtido rico chocolatoso navideño gamesa 280 gr",
+    "mixmatchcode": null,
+    "picture_name": "\\Images\\07500478047673\\07500478047673.1.jpg",
+    "normal_price": "61.9",
+    "special_price": null,
+    "priv_price": null,
+    "Brand": "Gamesa",
+    "picture_name2": "\\Images\\07500478047673\\07500478047673.2.jpg",
+    "UNITCONVERT": null,
+    "UNITMEASURE2": null,
+    "GRAMS": null,
+    "msi": null,
+    "productType": 1,
+    "combo": null,
+    "productscombo": null,
+    "promocombo": null,
+    "DescriptionCombo": null
+   }
+  ],
+  "402": [
+   {
+    "orderby": 201,
+    "DEPARTAMENTO": "402",
+    "DEPNOM": "¡CIERRA EL AÑO ESTRENANDO!",
+    "Articulo": "05797611",
+    "upc": "8806097038283",
+    "artconpie": "1 PZ",
+    "unitmeasure": "PZ",
+    "artdesc": "Pantalla 65 pulgadas 4k samsung 1 pz",
+    "mixmatchcode": null,
+    "picture_name": "\\Images\\08806097038283\\08806097038283.1.jpg",
+    "normal_price": "13990.0",
+    "special_price": 7990.0,
+    "priv_price": null,
+    "Brand": "Samsung",
+    "picture_name2": "\\Images\\08806097038283\\08806097038283.2.jpg",
+    "UNITCONVERT": null,
+    "UNITMEASURE2": null,
+    "GRAMS": null,
+    "msi": true,
+    "productType": 2,
+    "combo": null,
+    "productscombo": null,
+    "promocombo": null,
+    "DescriptionCombo": null
+   },
+   {
+    "orderby": 202,
+    "DEPARTAMENTO": "402",
+    "DEPNOM": "¡CIERRA EL AÑO ESTRENANDO!",
+    "Articulo": "05786470",
+    "upc": "7501630245043",
+    "artconpie": "1 PZ",
+    "unitmeasure": "PZ",
+    "artdesc": "Pantalla 55 qled harmon tec 1 pz",
+    "mixmatchcode": null,
+    "picture_name": "\\Images\\07501630245043\\07501630245043.1.jpg",
+    "normal_price": "7990.0",
+    "special_price": 5490.0,
+    "priv_price": null,
+    "Brand": "HARMON TEC",
+    "picture_name2": "\\Images\\07501630245043\\07501630245043.2.jpg",
+    "UNITCONVERT": null,
+    "UNITMEASURE2": null,
+    "GRAMS": null,
+    "msi": true,
+    "productType": 2,
+    "combo": null,
+    "productscombo": null,
+    "promocombo": null,
+    "DescriptionCombo": null
+   }
+  ]
+ },
+ "departments": [
+  {
+   "id": "401",
+   "description": "¡BRILLOS DE NAVIDAD!"
+  },
+  {
+   "id": "402",
+   "description": "¡CIERRA EL AÑO ESTRENANDO!"
+  },
+  {
+   "id": "340",
+   "description": "¡TUS FAVORITOS!"
+  }
+ ]
+}

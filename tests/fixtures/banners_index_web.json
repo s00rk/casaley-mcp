@@ -1,0 +1,21 @@
+{
+ "result": "true",
+ "banners": [
+  {
+   "id": 7813,
+   "order": null,
+   "image": "/system/banners/images/000/007/813/original/2026-11-23_16_49_19_-0700.png?1795477759",
+   "departmentid": "",
+   "web": true,
+   "products_count": 46
+  },
+  {
+   "id": 7815,
+   "order": null,
+   "image": "/system/banners/images/000/007/815/original/2026-11-23_16_51_19_-0700.png?1795477879",
+   "departmentid": "",
+   "web": true,
+   "products_count": 46
+  }
+ ]
+}

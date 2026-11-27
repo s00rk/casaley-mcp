@@ -1,0 +1,14 @@
+{
+ "result": "true",
+ "message": "  Estas comprando en Culiacan, si deseas cambiar tu ubicación presiona aquí.",
+ "sucursals": [
+  {
+   "sucursal": {
+    "appService": 1,
+    "store_id": "1086",
+    "storename": "Culiacan",
+    "Redirect": null
+   }
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+*.har
+capturas/
+.env
+.cache/
+*.sqlite
+__pycache__/
+.venv/
+.pytest_cache/
+.ruff_cache/
+REPORTE.md
+.mypy_cache/
+dist/
+build/
+*.egg-info/

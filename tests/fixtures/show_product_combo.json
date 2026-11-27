@@ -1,0 +1,40 @@
+{
+ "result": "true",
+ "in_wishlist": false,
+ "product": [
+  {
+   "Articulo": "05554756",
+   "upc": "0000075062811",
+   "artconpie": "45 GR",
+   "unitmeasure": "PZ",
+   "artdesc": "Desodorante barra calm touch dama dove 45 gr",
+   "mixmatchcode": "",
+   "picture_name2": "\\Images\\00000075062811\\00000075062811.2.jpg",
+   "normal_price": "77.5",
+   "special_price": 59.9,
+   "priv_price": null,
+   "Brand": "Dove",
+   "Description": "",
+   "grupodesc": "Higiene y Belleza",
+   "catdesc": "DESODORANTES",
+   "subcatdesc": "MUJER",
+   "UNITCONVERT": null,
+   "UNITMEASURE2": null,
+   "GRAMS": null,
+   "productInfo": null,
+   "productSpec": null,
+   "productPictures": "/Images/00000075062811/00000075062811.2.jpg",
+   "apartado": null,
+   "msi": null,
+   "productType": 1,
+   "combo": "0",
+   "productscombo": "<root><Producto upc=\"0000075062811\" cantidad=\"2\"/></root>",
+   "promocombo": "110.0",
+   "DescriptionCombo": "2 X 110.00",
+   "Emarsyscategory": "PPO>Higiene y Belleza>DESODORANTES>MUJER"
+  }
+ ],
+ "images": [
+  "/Images/00000075062811/00000075062811.2.jpg"
+ ]
+}

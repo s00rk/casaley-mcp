@@ -1,0 +1,7 @@
+# flake8 does not read pyproject.toml. Keep these values in sync with [tool.ruff] there.
+[flake8]
+max-line-length = 120
+max-complexity = 12
+# E203/E701: whitespace and one-line rules that conflict with the ruff/black formatter.
+extend-ignore = E203, E701
+exclude = .git, .venv, __pycache__, capturas, build, dist

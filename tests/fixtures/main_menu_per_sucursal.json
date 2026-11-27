@@ -1,0 +1,172 @@
+{
+ "result": "true",
+ "departments": [
+  {
+   "MenuID": "1",
+   "description": "DEPARTAMENTOS",
+   "ParentMenuId": "0",
+   "picture": null,
+   "departmentid": "            ",
+   "orderby": 132,
+   "child": "22",
+   "title": null,
+   "Emarsyscategory": "   ",
+   "Banner": null,
+   "products": [],
+   "children": [
+    {
+     "MenuID": "1003",
+     "description": "FRUTAS Y VERDURAS",
+     "ParentMenuId": "1",
+     "picture": "\\Content\\FYV.jpg",
+     "departmentid": "FYV         ",
+     "orderby": 1,
+     "child": "10",
+     "title": "DEPARTAMENTOS",
+     "Emarsyscategory": "FYV>Frutas y Verduras>RESTO>FLORES",
+     "Banner": null,
+     "products": [
+      {
+       "Articulo": "00068809",
+       "upc": "0000000000236",
+       "unitmeasure": "MZ",
+       "artdesc": "Berza mazo chico 1 mz",
+       "picture_name": "\\Images\\00000000000236\\00000000000236.1.jpg",
+       "normal_price": "17.9",
+       "artconpie": "1 MZ",
+       "Brand": "Medicinal",
+       "picture_name2": "\\Images\\00000000000236\\00000000000236.2.jpg",
+       "msi": "false",
+       "productType": "1",
+       "combo": null,
+       "productscombo": null,
+       "promocombo": "0",
+       "descriptioncombo": null,
+       "emarsyscategory": "FYV>Frutas y Verduras>VEGETALES>MAZOS"
+      }
+     ],
+     "children": [
+      {
+       "MenuID": "1021",
+       "description": "CEBOLLAS",
+       "ParentMenuId": "1003",
+       "picture": "Images\\00000000000207\\00000000000257.2.jpg",
+       "departmentid": "FYV01713    ",
+       "orderby": 4,
+       "child": "0",
+       "title": "FRUTAS Y VERDURAS",
+       "Emarsyscategory": "FYV>Frutas y Verduras>CEBOLLAS",
+       "Banner": null,
+       "products": [],
+       "children": []
+      },
+      {
+       "MenuID": "1022",
+       "description": "PAPAS",
+       "ParentMenuId": "1003",
+       "picture": "Images\\00000000000252\\00000000000252.2.jpg",
+       "departmentid": "FYV01712    ",
+       "orderby": 4,
+       "child": "0",
+       "title": "FRUTAS Y VERDURAS",
+       "Emarsyscategory": "FYV>Frutas y Verduras>PAPAS",
+       "Banner": null,
+       "products": [],
+       "children": []
+      },
+      {
+       "MenuID": "1023",
+       "description": "CHILES",
+       "ParentMenuId": "1003",
+       "picture": "Images\\00000000000277\\00000000000277.2.jpg",
+       "departmentid": "FYV01711    ",
+       "orderby": 4,
+       "child": "0",
+       "title": "FRUTAS Y VERDURAS",
+       "Emarsyscategory": "FYV>Frutas y Verduras>CHILES",
+       "Banner": null,
+       "products": [],
+       "children": []
+      }
+     ]
+    },
+    {
+     "MenuID": "3170",
+     "description": "ELECTRONICA Y LINEA BLANCA",
+     "ParentMenuId": "1",
+     "picture": "\\Content\\EYG.jpg",
+     "departmentid": "ENS00311    ",
+     "orderby": 1,
+     "child": "6",
+     "title": "DEPARTAMENTOS",
+     "Emarsyscategory": "ENS",
+     "Banner": null,
+     "products": [
+      {
+       "Articulo": "05815883",
+       "upc": "7500383120898",
+       "unitmeasure": "PZ",
+       "artdesc": "Tostador de pan rca 1 pz",
+       "picture_name": "\\Images\\07500383120898\\07500383120898.1.jpg",
+       "normal_price": "399",
+       "artconpie": "1 PZ",
+       "Brand": "Rca",
+       "picture_name2": "\\Images\\07500383120898\\07500383120898.2.jpg",
+       "msi": "true",
+       "productType": "1",
+       "combo": null,
+       "productscombo": null,
+       "promocombo": "0",
+       "descriptioncombo": null,
+       "emarsyscategory": "ENS>Comida y Algo Mas>ELECTRODOMESTICOS>PRENSADORES DE CALOR"
+      }
+     ],
+     "children": [
+      {
+       "MenuID": "3171",
+       "description": "ELECTRONICA",
+       "ParentMenuId": "3170",
+       "picture": "Images\\07503036872168\\07503036872168.2.jpg",
+       "departmentid": "ENS00903    ",
+       "orderby": 1,
+       "child": "0",
+       "title": "ELECTRONICA Y LINEA BLANCA",
+       "Emarsyscategory": "ENS",
+       "Banner": null,
+       "products": [],
+       "children": []
+      },
+      {
+       "MenuID": "3172",
+       "description": "ELECTRODOMESTICOS",
+       "ParentMenuId": "3170",
+       "picture": "Images\\00050875817432\\00050875817432.2.jpg",
+       "departmentid": "ENS00311    ",
+       "orderby": 1,
+       "child": "0",
+       "title": "ELECTRONICA Y LINEA BLANCA",
+       "Emarsyscategory": "ENS",
+       "Banner": null,
+       "products": [],
+       "children": []
+      },
+      {
+       "MenuID": "3175",
+       "description": "MODIFICADORES DE CLIMA",
+       "ParentMenuId": "3170",
+       "picture": "Images\\07501409033697\\07501409033697.2.jpg",
+       "departmentid": "ENS00804    ",
+       "orderby": 1,
+       "child": "0",
+       "title": "ELECTRONICA Y LINEA BLANCA",
+       "Emarsyscategory": "ENS",
+       "Banner": null,
+       "products": [],
+       "children": []
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
